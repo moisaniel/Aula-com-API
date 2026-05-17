@@ -1,0 +1,11 @@
+{
+  "produtos": [
+    {
+      "id": 2,
+      "produto": "Jogo 2",
+      "descricao": "Descrição do Jogo 2",
+      "foto": "jogo2.PNG",
+      "preco": 5000
+    }
+  ]
+}
